@@ -49,7 +49,7 @@ Para algunos de los puntos proveer imágenes.
 
 ### Referencias
 
-- https://try.github.io/
+- https://try.github.io/ [(Usos de branch)](https://learngitbranching.js.org/)
 - https://services.github.com/on-demand/downloads/es_ES/github-git-cheat-sheet.pdf
 - https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
