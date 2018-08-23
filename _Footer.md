@@ -1,0 +1,1 @@
+Basado en [clases del Ing. Ferrucci ](https://github.com/alexisfr/ing-software-3/wiki/Trabajo-Pr%C3%A1ctico-1---Git-B%C3%A1sico) para la asignatura de Ing. En Software 3 de la UCC.
